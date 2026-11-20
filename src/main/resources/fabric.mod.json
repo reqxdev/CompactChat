@@ -1,0 +1,14 @@
+{
+	"schemaVersion": 1,
+	"id": "compactchat",
+	"version": "1",
+	"name": "CompactChat",
+	"environment": "client",
+	"mixins": ["compactchat.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-language-kotlin": ">=1.14.2+kotlin.2.4.21"
+	}
+}

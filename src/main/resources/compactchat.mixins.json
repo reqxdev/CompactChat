@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "CompactChat.Mixins",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["ChatComponentAccessor", "ChatComponentMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
